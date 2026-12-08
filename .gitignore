@@ -1,0 +1,5 @@
+*.out
+*.exe
+*.o
+gmon.out
+program[0-9]*
